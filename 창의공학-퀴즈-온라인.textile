@@ -1,3 +1,5 @@
+
+
 창의공학 수업에서 학습해야된 내용 첫번쨰 IOT장치 개발 과정을 경험하면서 유연한 사고을 기른다.
 두번쨰 앱인벤터, 프로세싱, 아두이노을 배우면서 현업에서 말하는 프론트앤드, 백앤드, 장치을 경험해본다.
 세번째 혼자하기에 어려운 과제을 팀원들과 함께하며 협업을 방법을 배운다.
@@ -11,7 +13,7 @@ import processing.serial.*;
 Serial p;
 void setup(){
   p= new Serial(this,"COM7",9600);
-***
+
 
   
 }
@@ -111,3 +113,5 @@ void loop() {
 
 }
 ![앱인벤터](https://github.com/sorteadd/sa/assets/145013508/8d839a8f-d8a3-4fe8-95ca-ff984ec67f4f)
+
+
