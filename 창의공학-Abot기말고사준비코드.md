@@ -1,4 +1,5 @@
- ````const int sensorPin = A0; // 조도 센서 연결 핀
+ ````c++
+const int sensorPin = A0; // 조도 센서 연결 핀
 int sensorValue; // 조도 센서 값 저장 변수
 
 void setup() {
@@ -10,7 +11,8 @@ void loop() {
   Serial.println(sensorValue); // 값 시리얼로 출력
   delay(500); // 0.5초 딜레이
 }````
-````import processing.serial.*;
+````java
+import processing.serial.*;
 
 Serial myPort; // 시리얼 통신을 위한 객체
 int backgroundColor = 0; // 초기 배경 색상 설정 (검은색)
