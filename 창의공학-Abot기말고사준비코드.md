@@ -11,6 +11,10 @@ void loop() {
   Serial.println(sensorValue); // 값 시리얼로 출력
   delay(500); // 0.5초 딜레이
 }````
+
+
+
+
 ````java
 import processing.serial.*;
 
