@@ -40,5 +40,16 @@ void draw() {
   
   background(backgroundColor); // 배경 색상 적용
 }````
+````java
+else if (m.indexOf("GET")==0) {
+
+      c.write("HTTP/1.1 200 OK\r\n"); // POST 규격
+
+      c.write("Content-length: " + msg.length() + " \r\n\r\n"); // 데이터 길이
+
+      c.write(msg);
+````
+
+​
 
 
